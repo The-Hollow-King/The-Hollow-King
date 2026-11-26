@@ -1,3 +1,10 @@
 ## Hi there 👋
 
-Currently not too consistent with github because I'm busy with college events, exams and with also learning more about programming, data science, ml, space science, rocket science and stuff
+A first year data science student looking to leave positive and remarkable marks behind for the world to see. 
+I'm interested in computational physics and mathematics, data science, machine and deep learning, astrophysics and aerospace technologies
+Trying to break into the aerospace industry as a data science student
+
+Likes :
+Drawing
+Listening to music (j-pop, punk rock, classic rock, indie and pop music)
+Maths 😋
